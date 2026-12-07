@@ -7,8 +7,4 @@
   <img src="https://streak-stats.demolab.com?user=yudhaharista&theme=nightowl" alt="GitHub Streak">
 </a>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YudhaHarista&show_icons=true&hide=contribs,prs&cache_seconds=86400&theme=nightowl&card_width=495)
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YudhaHarista&theme=nightowl&show_icons=true&hide_border=false&layout=compact&card_width=495)](https://github.com/anuraghazra/github-readme-stats)
-
 </div>
